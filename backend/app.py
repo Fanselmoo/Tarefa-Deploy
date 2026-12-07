@@ -147,7 +147,7 @@ def conectar():
     return psycopg.connect(
         DB_URL,
         row_factory=dict_row,
-        connect_timeout=5,
+        connect_timeout=15,
         options=f"-c statement_timeout={STATEMENT_TIMEOUT_MS}",
     )
 
