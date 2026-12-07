@@ -1,6 +1,6 @@
 # Desenvolvimento-Full-Stack
 
-# 🔎 Consulta de Servidores do Executivo Federal
+# Consulta de Servidores do Executivo Federal
 
 Aplicação **Full Stack** desenvolvida para consulta de dados públicos de servidores ativos e aposentados do Poder Executivo Federal.
 
@@ -10,40 +10,40 @@ Os dados utilizados são provenientes do **Portal Brasileiro de Dados Abertos**.
 
 ---
 
-## 🛠️ Tecnologias e Ferramentas
+## Tecnologias e Ferramentas
 
 ### Back-end
 
-- 🐍 **Python**
-- 🌶️ **Flask** — desenvolvimento da API REST
-- 🚀 **Gunicorn (WSGI)** — servidor da aplicação
-- 📦 **JSON** — comunicação entre API e Front-end
+- **Python**
+- **Flask** — desenvolvimento da API REST
+- **Gunicorn (WSGI)** — servidor da aplicação
+- **JSON** — comunicação entre API e Front-end
 
 ### Banco de Dados
 
-- 🐘 **PostgreSQL**
+- **PostgreSQL**
 - Consultas indexadas
 - Busca por similaridade
 - Tratamento e preparação dos dados públicos
 
 ### Front-end
 
-- ⚛️ **React 19** + **Vite**
-- 🎨 **CSS**
-- 🌐 **nginx** — serve o build e encaminha `/api` para o Flask
+- **React 19** + **Vite**
+- **CSS**
+- **nginx** — serve o build e encaminha `/api` para o Flask
 - Requisições **HTTP/HTTPS** para consumo da API
 
 ### Infraestrutura e Desenvolvimento
 
-- 🐳 **Docker**
-- 🐳 **Docker Compose**
-- 📦 **Dockerfile**
-- 🌿 **Git**
-- 🐙 **GitHub**
+- **Docker**
+- **Docker Compose**
+- **Dockerfile**
+- **Git**
+- **GitHub**
 
 ---
 
-## 🏗️ Arquitetura
+## Arquitetura
 
 A aplicação é dividida em três serviços principais:
 
@@ -64,7 +64,7 @@ A aplicação é dividida em três serviços principais:
 └──────────────┘
 ```
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```text
 projeto/
@@ -88,22 +88,22 @@ projeto/
 
 ---
 
-## 🔍 Funcionalidades
+## Funcionalidades
 
 O sistema deverá permitir:
 
-- 🔎 Busca exata por nome;
-- 🔤 Busca por similaridade de nome;
-- 💼 Busca por cargo ou profissão;
-- 📍 Busca por estado (UF);
-- 🏛️ Busca por instituição ou órgão;
-- 🔗 Combinação de múltiplos filtros;
-- 📄 Paginação dos resultados;
-- 📦 Retorno dos dados através de API REST em formato JSON.
+- Busca exata por nome;
+- Busca por similaridade de nome;
+- Busca por cargo ou profissão;
+- Busca por estado (UF);
+- Busca por instituição ou órgão;
+- Combinação de múltiplos filtros;
+- Paginação dos resultados;
+- Retorno dos dados através de API REST em formato JSON.
 
 ---
 
-## ▶️ Como executar
+## Como executar
 
 ```bash
 cp .env.example .env            # defina POSTGRES_PASSWORD (a senha não pode ter @ / : ? #)
